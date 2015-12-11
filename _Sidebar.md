@@ -2,4 +2,4 @@
 
 ###Add-in Fundamentals 
 
- * [Pro Guide: Your first add-in](ProGuide-Build-Your-First-Add-in)
+ * [アドイン作成の基本手順](アドイン作成の基本手順)
