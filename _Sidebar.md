@@ -17,7 +17,7 @@
 **カスタマイズ**
 
 * [リボン・タブ・グループのカスタマイズ](リボン・タブ・グループのカスタマイズ)
-* [ProGuide: Buttons](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Buttons)
+* [ボタンのカスタマイズ](ボタンのカスタマイズ)
 * [ProGuide: Label Controls](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Label-Controls)
 * [ProGuide: Checkboxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Checkboxes)
 * [ProGuide: Edit Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Edit-Boxes)
