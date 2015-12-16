@@ -19,7 +19,7 @@
 * [リボン・タブ・グループ](リボン・タブ・グループ)
 * [ボタン](ボタン)
 * [ラベル コントロール](ラベル コントロール)
-* [ProGuide: Checkboxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Checkboxes)
+* [チェックボックス](チェックボックス)
 * [ProGuide: Edit Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Edit-Boxes)
 * [ProGuide: Combo Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Combo-boxes)
 * [ProGuide: Palettes and Split Buttons](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Palettes-and-Split-Buttons)
