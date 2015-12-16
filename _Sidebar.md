@@ -20,7 +20,7 @@
 * [ボタン](ボタン)
 * [ラベル コントロール](ラベル コントロール)
 * [チェックボックス](チェックボックス)
-* [ProGuide: Edit Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Edit-Boxes)
+* [編集ボックス](編集ボックス)
 * [ProGuide: Combo Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Combo-boxes)
 * [ProGuide: Palettes and Split Buttons](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Palettes-and-Split-Buttons)
 * [ProGuide: Galleries](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Galleries)
