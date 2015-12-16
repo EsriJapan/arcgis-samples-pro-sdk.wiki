@@ -22,7 +22,7 @@
 * [チェックボックス](チェックボックス)
 * [編集ボックス](編集ボックス)
 * [コンボ ボックス](コンボ ボックス)
-* [ProGuide: Palettes and Split Buttons](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Palettes-and-Split-Buttons)
+* [パレットとスプリット ボタン](パレットとスプリット ボタン)
 * [ProGuide: Galleries](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Galleries)
 * [ProGuide: Dockpanes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Dockpanes)
 * [ProGuide: Code Your Own States and Conditions](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Code-Your-Own-States-and-Conditions)
