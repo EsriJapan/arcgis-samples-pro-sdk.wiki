@@ -21,7 +21,7 @@
 * [ラベル コントロール](ラベル コントロール)
 * [チェックボックス](チェックボックス)
 * [編集ボックス](編集ボックス)
-* [ProGuide: Combo Boxes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Combo-boxes)
+* [コンボ ボックス](コンボ ボックス)
 * [ProGuide: Palettes and Split Buttons](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Palettes-and-Split-Buttons)
 * [ProGuide: Galleries](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Galleries)
 * [ProGuide: Dockpanes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Dockpanes)
