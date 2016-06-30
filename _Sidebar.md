@@ -31,6 +31,7 @@
 * [ProGuide: ArcGIS Pro Styles](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGIS-Pro-Styles)
 * [ProGuide: Customize the Splash Screen](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGISPro-Config-Xml#how-to-customize-the-splash-screen)
 * [ProGuide: Apply DAML Customization](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGISPro-Config-Xml#how-to-apply-a-daml-customization)
+
 -------------------------
 
 ###Content
@@ -76,6 +77,7 @@
 
 * [ProGuide: RelationalOperations](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Relational-Operations)
 * [ProGuide: Custom Relational Operations](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Custom-Relational-Operations)
+
 --------------------------
 
 ###Geoprocessing
