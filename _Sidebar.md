@@ -13,6 +13,8 @@
 
 * [ProConcepts: Framework](https://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-Framework)
 * [ProSnippets: Framework](https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Framework)
+* [ProGuide: Commandlines switches for ArcGISPro.exe](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Command-lines-switches-for-ArcGISPro.exe)
+
 
 **カスタマイズ**
 
@@ -27,7 +29,8 @@
 * [ProGuide: Dockpanes](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Dockpanes)
 * [ProGuide: Code Your Own States and Conditions](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Code-Your-Own-States-and-Conditions)
 * [ProGuide: ArcGIS Pro Styles](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGIS-Pro-Styles)
-
+* [ProGuide: Customize the Splash Screen](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGISPro-Config-Xml#how-to-customize-the-splash-screen)
+* [ProGuide: Apply DAML Customization](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGISPro-Config-Xml#how-to-apply-a-daml-customization)
 -------------------------
 
 ###Content
@@ -68,6 +71,11 @@
 * [ProConcepts: Geometry](https://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-Geometry)
 * [ProSnippets: Geometry](https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Geometry)
 
+
+**Relational Operations**
+
+* [ProGuide: RelationalOperations](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Relational-Operations)
+* [ProGuide: Custom Relational Operations](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Custom-Relational-Operations)
 --------------------------
 
 ###Geoprocessing
@@ -122,4 +130,7 @@
 * <a href="http://pro.arcgis.com/en/pro-app/sdk/api-reference/" target="_blank">ArcGIS Pro API Reference Guide</a>
 * <a href="http://pro.arcgis.com/en/pro-app/sdk/" target="_blank">ArcGIS Pro SDK (pro.arcgis.com)</a>
 * <a href="http://github.com/Esri/arcgis-pro-sdk-community-samples" target="_blank">arcgis-pro-sdk-community-samples</a>
+* [ArcGISPro Config XML Reference](https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS-Pro-Config-XML-Reference)
+* [ArcGISPro Registry Keys](https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS-Pro-Registry-Keys)
+* [ArcGIS Pro DAML ID Reference](https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS%20Pro%20DAML%20ID%20Reference)
 * [FAQ](https://github.com/Esri/arcgis-pro-sdk/wiki/FAQ)
